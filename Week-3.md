@@ -1,0 +1,3 @@
+This week, I was busy so I could only play with a new toy which belongs to José María Cañas: Intel Realsense 2, a RGBD camera.
+
+Once the driver was installed and it was verified that everything worked fine, I installed the ROS node to create rosbags files to learn how to produce them. The files were created using RGB raw image and the 3D points. Finally, everything was reproduced (rosbag play command) to check if it worked properly.
