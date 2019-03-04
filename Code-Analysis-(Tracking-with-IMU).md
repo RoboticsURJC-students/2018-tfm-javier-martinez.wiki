@@ -9,7 +9,7 @@ Firstly and most importantly for our case, the "Prediction" step estimates the c
 This predicted pose is subsequently improved with the next steps: image alignment and the projection of 3D points. This final pose is used to update the EKF model (as well as the angular speed and linear acceleration provided by the IMU when used).
 
 ## Prediction model
-The state of the system (<img src="https://latex.codecogs.com/gif.latex?\hat&space;X" title="state estimation" />) of EKF used with an inertial motion model is described as:
+The state of the system (<img src="https://latex.codecogs.com/gif.latex?X" title="state" />) of EKF used with an inertial motion model is described as:
 
 <p align="center">
 <img src="https://latex.codecogs.com/gif.latex?X&space;=&space;[p,&space;q,&space;v,&space;w,&space;a]" title="State of the system" />
