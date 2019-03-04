@@ -19,7 +19,7 @@ The transition model which allows the generation of a new estimation of the stat
 <img src="https://latex.codecogs.com/gif.latex?\hat&space;X_t=f(X)+w_t,\&space;where&space;\&space;f(X)&space;=&space;\begin{cases}&space;\hat&space;p&space;=&space;p&space;&plus;&space;v&space;\Delta&space;t\\&space;\hat&space;q&space;=&space;q&space;\odot&space;q\{w&space;\Delta&space;t\}\\&space;\hat&space;v&space;=&space;v&space;&plus;&space;a&space;\Delta&space;t\\&space;\hat&space;w&space;=&space;w\\&space;\hat&space;a&space;=&space;a&space;\end{cases}\right." title="Transition model f(X)" />
 </p>
 
-where:
+where the conversion to a quaternion from a 3d vector, denoted as <img src="https://latex.codecogs.com/gif.latex?q\{\Theta\}" title="q" />, is done as follows: 
 
 <p align="center">
 <img src="https://latex.codecogs.com/gif.latex?q\{{\Theta}\}&space;=&space;\begin{cases}&space;if&space;\&space;|\Theta|&space;>&space;0,&space;&&space;q=[cos(\frac{|\Theta|}{2}),&space;\Theta_x&space;sin(\frac{|\Theta|}{2}),&space;\Theta_y&space;sin(\frac{|\Theta|}{2}),&space;\Theta_z&space;sin(\frac{|\Theta|}{2})]&space;\\&space;otherwise,&space;&&space;q=[1,&space;0,&space;0,&space;0]&space;\end{cases}" title="Quaternion conversion" />
