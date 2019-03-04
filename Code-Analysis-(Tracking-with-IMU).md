@@ -16,6 +16,7 @@ The state of the system (<img src="https://latex.codecogs.com/gif.latex?X" title
 </p>   
  
 where p is the camera position as 3d vector, q is the orientation expressed as a quaternion (w,x,y,z), v is the linear velocity, w is the angular velocity and a is the linear acceleration (v, w and a are expressed as 3d vector).
+
 The transition model which allows the generation of a new estimation of the state (<img src="https://latex.codecogs.com/gif.latex?\hat&space;X" title="state estimation" />) from the previous state (<img src="https://latex.codecogs.com/gif.latex?X" title="state of the system" />) is described as it follows:
 
 <p align="center">
