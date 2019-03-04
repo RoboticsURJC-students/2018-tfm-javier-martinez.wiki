@@ -22,5 +22,5 @@ The transition model which allows the generation of a new estimation of the stat
 where <img src="https://latex.codecogs.com/gif.latex?q\{\Theta\}" title="q" /> represents a 3D rotation expressed as quaternion: 
 
 <p align="center">
-<img src="https://latex.codecogs.com/gif.latex?q\{{\Theta}\}&space;=&space;\begin{cases}&space;if&space;\&space;|\Theta|&space;>&space;0,&space;&&space;q=[cos(\frac{|\Theta|}{2}),&space;\Theta_x&space;sin(\frac{|\Theta|}{2}),&space;\Theta_y&space;sin(\frac{|\Theta|}{2}),&space;\Theta_z&space;sin(\frac{|\Theta|}{2})]&space;\\&space;otherwise,&space;&&space;q=[1,&space;0,&space;0,&space;0]&space;\end{cases}" title="Quaternion conversion" />
+<img src="https://latex.codecogs.com/gif.latex?q\{{\Theta}\}&space;=&space;\begin{cases}&space;if&space;\&space;|\Theta|&space;>&space;0,&space;&&space;q=[cos(\frac{|\Theta|}{2}),&space;\frac{\Theta_x}{|\Theta|}&space;sin(\frac{|\Theta|}{2}),&space;\frac{\Theta_y}{|\Theta|}&space;sin(\frac{|\Theta|}{2}),&space;\frac{\Theta_z}{|\Theta|}&space;sin(\frac{|\Theta|}{2})]&space;\\&space;otherwise,&space;&&space;q=[1,&space;0,&space;0,&space;0]&space;\end{cases}" title="Quaternion conversion" />
 </p>
